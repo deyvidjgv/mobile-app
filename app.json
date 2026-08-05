@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Comida Rápida App",
+    "slug": "comida-rapida-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FF4B3E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.comidarapida.app"
+    },
+    "android": {
+      "package": "com.comidarapida.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FF4B3E"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
